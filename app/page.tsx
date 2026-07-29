@@ -1,3 +1,5 @@
+export const dynamic = "force-dynamic";
+
 export default function Home() {
   return <main className="transition-page">
     <header><p className="old-name">Creative Duo</p><p className="status"><i /> Brand transition</p></header>
