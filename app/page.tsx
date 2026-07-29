@@ -1,17 +1,14 @@
 export const dynamic = "force-dynamic";
 
 export default function Home() {
-  return <main className="transition-page">
-    <header><p className="old-name">Creative Duo</p><p className="status"><i /> Brand transition</p></header>
-    <section className="message">
-      <p className="eyebrow">A new chapter</p>
-      <h1>Creative Duo<br />is now <span>Vyrelis.</span></h1>
-      <p className="intro">Same people. Same creative drive. A new name that better reflects where we&apos;re headed—and the work we&apos;re ready to make.</p>
-      <a className="primary" href="https://vyrelis.com">Visit Vyrelis <b>↗</b></a>
-      <p className="redirect">Our new home is <a href="https://vyrelis.com">vyrelis.com</a></p>
-      <div className="transition-map" aria-label="Creative Duo becomes Vyrelis"><div><span>Then</span><strong>Creative Duo</strong></div><i>→</i><div><span>Now</span><strong>Vyrelis</strong></div><p>Same people. New possibilities.</p></div>
+  return <main className="rebrand">
+    <header className="topbar"><p>Creative Duo <span>→</span> Vyrelis</p><p>Brand transition / 2020—</p><a href="https://vyrelis.com">vyrelis.com <b>↗</b></a></header>
+    <section className="stage">
+      <div className="grid-lines" aria-hidden="true" />
+      <div className="copy"><p className="kicker">A new chapter</p><h1><span>Creative Duo</span><strong>becomes</strong><em>Vyrelis.</em></h1><p className="statement">Same team. Same purpose. A more focused identity for the ideas, products, and partnerships ahead.</p><a className="launch" href="https://vyrelis.com">Explore the new Vyrelis <i>→</i></a></div>
+      <div className="visual"><div className="visual-image" /><div className="visual-frame" /><p className="visual-label">The next iteration</p><span className="visual-count">01 / 01</span></div>
+      <div className="edge-note"><span>Previously</span><b>Creative Duo</b></div>
     </section>
-    <aside className="brand-panel" aria-label="Vyrelis brand"><div className="panel-image" /><div className="panel-caption"><p>Previously Creative Duo</p><p>Est. 2020</p></div></aside>
-    <footer><p>Thank you for being part of the journey.</p><a href="https://vyrelis.com">vyrelis.com <span>↗</span></a></footer>
+    <footer><p>Thank you for growing with us.</p><p>© Vyrelis 2020</p></footer>
   </main>;
 }
