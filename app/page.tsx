@@ -8,7 +8,7 @@ export default function Home() {
       <a className="primary" href="https://vyrelis.com">Visit Vyrelis <b>↗</b></a>
       <p className="redirect">Our new home is <a href="https://vyrelis.com">vyrelis.com</a></p>
     </section>
-    <aside className="brand-panel" aria-label="Vyrelis brand"><div className="orbital orbital-one" /><div className="orbital orbital-two" /><div className="signal-dot" /><div className="panel-image" /><div className="panel-caption"><p>Previously Creative Duo</p><p>Est. 2020</p></div></aside>
+    <aside className="brand-panel" aria-label="Vyrelis brand"><div className="panel-image" /><div className="panel-caption"><p>Previously Creative Duo</p><p>Est. 2020</p></div></aside>
     <footer><p>Thank you for being part of the journey.</p><a href="https://vyrelis.com">vyrelis.com <span>↗</span></a></footer>
   </main>;
 }
