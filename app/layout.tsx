@@ -13,11 +13,11 @@ const geistMono = Geist_Mono({
 });
 
 export const metadata: Metadata = {
-  title: "Virelis — Previously Creative Duo",
-  description: "Creative Duo is now Virelis. Discover the next chapter.",
+  title: "Vyrelis — Previously Creative Duo",
+  description: "Creative Duo is now Vyrelis. Discover the next chapter.",
   openGraph: {
-    title: "Virelis — Previously Creative Duo",
-    description: "Creative Duo is now Virelis. Discover the next chapter.",
+    title: "Vyrelis — Previously Creative Duo",
+    description: "Creative Duo is now Vyrelis. Discover the next chapter.",
     images: ["/og.png"],
   },
   icons: {
