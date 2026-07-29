@@ -1,12 +1,17 @@
+const reasons = [["Clarity","A clearer name for the work and ideas we put into the world."],["Growth","A new identity that reflects where we are and where we&apos;re headed."],["Energy","A sharper, more modern expression for everything we create."],["Vision","The same commitment—now with a broader view of what&apos;s possible."]];
+const changes = [["New visual identity","A brighter, more focused look that reflects Vyrelis."],["A clearer digital home","A streamlined experience for finding our work and connecting with us."],["More ways forward","New ideas, products and creative possibilities ahead."],["Refreshed voice","A more direct way to tell our story and share what we believe."]];
+const faqs = ["Why did Creative Duo change its name?","Will the work and team stay the same?","Where can I find the new Vyrelis website?","How can I get in touch?"];
+
 export const dynamic = "force-dynamic";
 
-export default function Home() {
-  return <main className="welcome">
-    <header className="welcome-nav"><a href="#top" className="vyrelis-mark">VYRELIS</a><a href="https://vyrelis.com">Visit vyrelis.com <span>↗</span></a></header>
-    <section className="welcome-main" id="top">
-      <div className="welcome-copy"><p className="eyebrow">A new chapter</p><h1>Creative Duo<br />is now <b>Vyrelis.</b></h1><p>We&apos;ve evolved our name and identity. The team, care and creative ambition you know are all still here—now with a clearer home for what&apos;s next.</p><a className="welcome-cta" href="https://vyrelis.com">Visit Vyrelis <span>→</span></a><small>Established 2020</small></div>
-      <div className="welcome-art"><div className="art-image" /><div className="art-shine" /><p>Same spirit. New name.</p></div>
-    </section>
-    <footer><p>Previously known as Creative Duo</p><p>© 2020 Vyrelis</p></footer>
-  </main>;
-}
+export default function Home(){return <main className="page">
+  <header className="nav"><a className="logo" href="#top"><i>V</i>Vyrelis</a><nav><a href="#why">Why we changed</a><a href="#same">What stays the same</a><a href="#new">What&apos;s new</a></nav><a className="contact" href="https://vyrelis.com">Visit Vyrelis <b>↗</b></a></header>
+  <section className="hero" id="top"><div className="hero-copy"><p className="eyebrow">New chapter. Same creative drive.</p><h1>Creative Duo<br/>is now <span>Vyrelis.</span></h1><p>We&apos;ve evolved our name and identity to better reflect who we are today, where we&apos;re headed tomorrow, and the work we&apos;re here to make.</p><div className="actions"><a href="https://vyrelis.com">Explore the new brand <b>→</b></a><a className="secondary" href="#why">See what changed <b>↓</b></a></div></div><div className="brand-shift"><div className="old-card"><span>Creative<br/>Duo</span></div><i>→</i><div className="new-card"><div /></div></div></section>
+  <section className="why section" id="why"><p className="eyebrow">Why we rebranded</p><h2>A new name for our next era of <span>impact.</span></h2><div className="reason-grid">{reasons.map(([title,body],i)=><article key={title}><i>{["◎","▥","↗","◉"][i]}</i><div><h3>{title}</h3><p>{body}</p></div></article>)}</div></section>
+  <section className="same" id="same"><p className="eyebrow">What stays the same</p><h2>Our foundation hasn&apos;t changed.</h2><p className="lead">Our values, our people, and our promise to you remain the same.</p><div className="same-grid"><article><i>◇</i><h3>Same mission</h3><p>Helping ambitious brands move forward with confidence.</p></article><article><i>◌</i><h3>Same team</h3><p>The people and creative partnership you know and trust.</p></article><article><i>♡</i><h3>Same values</h3><p>Curiosity, clarity and care in every detail.</p></article><article><i>⌁</i><h3>Same commitment</h3><p>We&apos;re here for the long haul—committed to what comes next.</p></article></div></section>
+  <section className="new section" id="new"><p className="eyebrow">What&apos;s new</p><h2>A refreshed identity. An elevated <span>experience.</span></h2><div className="new-grid">{changes.map(([title,body],i)=><article key={title}><div className={`thumb thumb-${i}`}><span>{i===0?"V":i===1?"✦":i===2?"◆":"↗"}</span></div><h3>{title}</h3><p>{body}</p></article>)}</div></section>
+  <section className="journey section"><p className="eyebrow">Our journey</p><h2>From Creative Duo to <span>Vyrelis.</span></h2><div className="timeline"><article><i>2019</i><b>Creative Duo begins</b><p>Our first ideas take shape.</p></article><article><i>2020</i><b>Established</b><p>A creative partnership built to grow.</p></article><article><i>2024</i><b>New possibilities</b><p>A broader vision comes into focus.</p></article><article className="active"><i>Now</i><b>Vyrelis</b><p>The same creative drive. A new name.</p></article></div></section>
+  <section className="faq section"><p className="eyebrow">FAQ</p><h2>Common questions about our rebrand.</h2><div>{faqs.map(q=><button key={q}>{q}<b>+</b></button>)}</div></section>
+  <section className="cta"><i>V</i><div><h2>The future is bright.<br/>Let&apos;s build it—together.</h2><p>We&apos;re excited for what&apos;s ahead and grateful to have you with us.</p></div><a href="https://vyrelis.com">Explore Vyrelis <b>→</b></a></section>
+  <footer><div className="logo"><i>V</i>Vyrelis</div><p>Previously known as Creative Duo</p><a href="https://vyrelis.com">vyrelis.com ↗</a><small>© 2020 Vyrelis. All rights reserved.</small></footer>
+</main>}
