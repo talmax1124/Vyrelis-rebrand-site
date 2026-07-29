@@ -1,0 +1,7 @@
+html,body{font-family:var(--font-manrope),"Helvetica Neue",Arial,sans-serif;font-feature-settings:"kern" 1,"liga" 1;font-synthesis:none}
+.topbar{font-family:var(--font-manrope),sans-serif;letter-spacing:.08em}
+.copy h1{font-family:var(--font-manrope),sans-serif;letter-spacing:-.055em;line-height:.86;font-weight:500}
+.copy h1 span{letter-spacing:-.035em;font-weight:500}
+.copy h1 strong{letter-spacing:-.045em;font-weight:500}
+.copy h1 em{font-family:var(--font-manrope),sans-serif;font-style:normal;letter-spacing:-.065em;font-weight:700}
+.statement{letter-spacing:-.01em;line-height:1.6}
